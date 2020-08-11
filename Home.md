@@ -1,1 +1,1 @@
-- [developer arrangement](https://github.com/qorzj/wax-mock/issues/3)
+- [developer arrangement #3](https://github.com/qorzj/wax-mock/issues/3)
