@@ -1,1 +1,2 @@
 - [developer arrangement #3](https://github.com/qorzj/wax-mock/issues/3)
+- [高可用mock文档 #9](https://github.com/qorzj/wax-mock/issues/9)
